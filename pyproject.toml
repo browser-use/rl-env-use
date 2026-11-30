@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "Build RL environments for any domain from real cases that Browser Use agents mine from the web"
 license = { file = "LICENSE" }
 requires-python = ">=3.11"
-dependencies = ["browser-use==0.13.10", "httpx", "pydantic>=2", "rich"]
+dependencies = ["browser-use==0.13.14", "httpx", "pydantic>=2", "rich"]
 
 [project.optional-dependencies]
 test = ["pytest", "pytest-asyncio"]
